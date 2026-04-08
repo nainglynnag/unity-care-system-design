@@ -65,10 +65,10 @@ All design artifacts are located in the [`/docs`](./docs) folder.
 
 | Artifact                                                        | Description                                                                     |
 | --------------------------------------------------------------- | ------------------------------------------------------------------------------- |
-| [`erd_unity_care.png`](./docs/erd_unity_care.png)               | Entity Relationship Diagram — full DB schema                                    |
 | [`use_case_diagram.pdf`](./docs/use_case_diagram.pdf)           | Use case diagram for all three roles                                            |
 | [`use_case_description.pdf`](./docs/use_case_description.pdf)   | Detailed descriptions for all 15 use cases (UC-P-01 to UC-A-08)                 |
 | [`class_diagram.pdf`](./docs/class_diagram.pdf)                 | Class diagrams for User Management, Incident Management, and Mission Management |
 | [`sequence_diagram.pdf`](./docs/sequence_diagram.pdf)           | 17 sequence diagrams covering every major flow                                  |
 | [`state_machine_diagram.pdf`](./docs/state_machine_diagram.pdf) | State machines for Incident, Volunteer Application, and Mission lifecycles      |
 | [`deployment_diagram.pdf`](./docs/deployment_diagram.pdf)       | Deployment topology across client, app, and DB servers                          |
+| [`erd_unity_care.png`](./docs/erd_unity_care.png)               | Entity Relationship Diagram — full DB schema                                    |
